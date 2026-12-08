@@ -41,7 +41,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-border-light pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-content-muted-2 text-xs">© {new Date().getFullYear()} ENAMIS SYSTEMS · Lagos, Nigeria · All rights reserved.</p>
+          <p className="text-content-muted-2 text-xs">© {new Date().getFullYear()} ENAMIS SYSTEMS · Lagos, Nigeria · All rights reserved. · Website by <a href="https://joetech360.ng" className="hover:text-content-muted transition-colors duration-150">Joetech</a></p>
           <div className="flex items-center gap-4">
             {["Services", "About", "Contact"].map((l) => (
               <Link key={l} href={l === "Services" ? "#services" : `/${l.toLowerCase()}`}
